@@ -1,0 +1,18 @@
+2026-12-02 12:00:31,521 WARNING: HTTP 429 on page 3; waiting 2.0 seconds
+2026-12-02 12:00:33,523 WARNING: HTTP 503 on page 4; retry 1 in 1.08 seconds
+2026-12-02 12:00:34,611 WARNING: HTTP 429 on page 4; waiting 2.0 seconds
+2026-12-02 12:00:36,615 ERROR: Invalid JSON on page 4: Expecting value: line 1 column 61 (char 60)
+2026-12-02 12:00:36,621 WARNING: HTTP 503 on page 4; retry 4 in 8.85 seconds
+2026-12-02 12:00:45,469 WARNING: HTTP 429 on page 4; waiting 2.0 seconds
+2026-12-02 12:00:47,470 ERROR: Retries exhausted on page 4
+2026-12-02 12:05:11,642 WARNING: Network error: <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:05:13,039 WARNING: Network error: <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:05:15,824 WARNING: Network error: <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:05:20,309 WARNING: Network error: <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:05:28,338 ERROR: Network retries exhausted on page 1: <urlopen error [Errno 111] Connection refused>
+2026-12-02 12:08:55,405 WARNING: HTTP 503 on page 2; retry 1
+2026-12-02 12:08:56,838 WARNING: HTTP 429 on page 2; retry 1
+2026-12-02 12:08:58,848 WARNING: HTTP 429 on page 4; retry 1
+2026-12-02 12:09:00,851 ERROR: Invalid JSON on page 4: Expecting value: line 1 column 61 (char 60)
+2026-12-02 12:09:00,857 WARNING: HTTP 429 on page 5; retry 1
+2026-12-02 12:09:02,871 INFO: Harvest completed: 100 events
